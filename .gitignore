@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Raw scraped data (thousands of files, don't commit)
+raw/
+
+# Secrets - cookies, API keys, DB credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
